@@ -1,0 +1,28 @@
+{
+ "metric": "recall",
+ "split": "val",
+ "seeds": [
+  0,
+  1
+ ],
+ "a": [
+  0.2762350500282148,
+  0.2720017156943825
+ ],
+ "b": [
+  0.31217316922867566,
+  0.33217744908323704
+ ],
+ "diff": [
+  0.03594,
+  0.06018
+ ],
+ "mean": 0.04806,
+ "min_max": [
+  0.03594,
+  0.06018
+ ],
+ "ci95": null,
+ "p_signflip": 0.5,
+ "verdict": "B better on every seed pair (few seeds: not proof; add seeds, then test once)"
+}

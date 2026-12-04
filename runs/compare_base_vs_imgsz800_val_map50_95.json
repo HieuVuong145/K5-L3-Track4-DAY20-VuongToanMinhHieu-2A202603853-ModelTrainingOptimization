@@ -1,0 +1,28 @@
+{
+ "metric": "map50_95",
+ "split": "val",
+ "seeds": [
+  0,
+  1
+ ],
+ "a": [
+  0.1596841035342562,
+  0.15228318059028667
+ ],
+ "b": [
+  0.1820380284245594,
+  0.17375753465878094
+ ],
+ "diff": [
+  0.02235,
+  0.02147
+ ],
+ "mean": 0.02191,
+ "min_max": [
+  0.02147,
+  0.02235
+ ],
+ "ci95": null,
+ "p_signflip": 0.5,
+ "verdict": "B better on every seed pair (few seeds: not proof; add seeds, then test once)"
+}

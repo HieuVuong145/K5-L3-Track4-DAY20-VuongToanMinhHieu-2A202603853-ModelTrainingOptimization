@@ -1,0 +1,61 @@
+{
+ "name": "lpft_s0",
+ "model": "yolo26n.pt",
+ "schedule": "linear",
+ "decay": 0.2,
+ "lpft": 6,
+ "args": {
+  "data": "data/nuimages/data.yaml",
+  "epochs": 20,
+  "imgsz": 640,
+  "batch": 16,
+  "seed": 0,
+  "optimizer": "AdamW",
+  "lr0": 0.002,
+  "device": "mps",
+  "plots": true
+ },
+ "data_sha256": "013880ed6a5d9f5ce8186782ca2f2257d85a33a5a807686c2e6a3a11174d39bb",
+ "data_splits_sha256": {
+  "train": "7d837da66df896b7fa402e200ccfe531249cf103e7aa04bfbedc532edce429ae",
+  "val": "d7e133cd036bd07b3282d283fa405b6ba0c64f8792253da83867bd3216221ea6"
+ },
+ "freeze_layers": 10,
+ "ft_lr_mult": 0.1,
+ "env": {
+  "python": "3.14.3",
+  "torch": "2.15.0",
+  "ultralytics": "8.4.226",
+  "device": "mps",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "git": "e077e8a-dirty"
+ },
+ "stages": {
+  "stage1": {
+   "data": "data/nuimages/data.yaml",
+   "epochs": 6,
+   "imgsz": 640,
+   "batch": 16,
+   "seed": 0,
+   "optimizer": "AdamW",
+   "lr0": 0.002,
+   "device": "mps",
+   "plots": true,
+   "freeze": 10
+  },
+  "stage2": {
+   "data": "data/nuimages/data.yaml",
+   "epochs": 14,
+   "imgsz": 640,
+   "batch": 16,
+   "seed": 0,
+   "optimizer": "AdamW",
+   "lr0": 0.0002,
+   "device": "mps",
+   "plots": true,
+   "freeze": null,
+   "warmup_epochs": 0
+  }
+ },
+ "minutes": 10.7
+}

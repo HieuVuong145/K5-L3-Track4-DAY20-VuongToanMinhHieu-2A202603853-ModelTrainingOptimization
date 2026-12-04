@@ -1,0 +1,28 @@
+{
+ "run": "imgsz800_s0",
+ "weights": "runs/imgsz800_s0/weights/best.pt",
+ "split": "test",
+ "imgsz": 800,
+ "env": {
+  "python": "3.14.3",
+  "torch": "2.15.0",
+  "ultralytics": "8.4.226",
+  "device": "mps",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "git": "e077e8a-dirty"
+ },
+ "inputs": {
+  "weights_sha256": "4fe4a81f004e4c53a511973ba30408ed41e1e38518e90c30bea8abdafdd3961b",
+  "data_split_sha256": "99c0501097f86cf08e6353db8e1a5f8417328f7b89b96c2550f540b846a70ad1",
+  "threshold": 0.1201,
+  "imgsz_override": null,
+  "device": "mps",
+  "preview": false
+ },
+ "threshold": 0.1201,
+ "map50_95": 0.20685400034428178,
+ "map50": 0.35272946564498564,
+ "precision": 0.44017800554074654,
+ "recall": 0.3829958047421455,
+ "n_classes_seen": 10
+}
